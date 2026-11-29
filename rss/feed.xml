@@ -145,9 +145,9 @@
       <description>Easy remote server component. Port: 8080 - Checksum: 0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807</description>
     </item>
     <item>
-      <title>ps5upload (v13.0.2)</title>
-      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.0.2/ps5upload_v13.0.2.elf</link>
-      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 50af546cdb423c4db816e04d9cf360183fe56948ad5d7a90b208a273a11d0309</description>
+      <title>ps5upload (v13.0.6)</title>
+      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.0.6/ps5upload_v13.0.6.elf</link>
+      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 535bbe7583a0da07e74ee85e9adf797c0f8fddb5885947a36fc3384bfd6dfaec</description>
     </item>
     <item>
       <title>airpsx (0.19)</title>
@@ -240,9 +240,9 @@
       <description>Chargeur universel de payloads permettant de lancer automatiquement vos outils favoris au démarrage de l'exploit. - Checksum: cc6a464ceaa23472cc35d557efe60a5fc3f8ebd46cf1a84790c04a2be9c5bee1</description>
     </item>
     <item>
-      <title>pldmgr (v0.6.3)</title>
-      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.3/pldmgr_v0.6.3.elf</link>
-      <description>Interface d'administration et de gestion réseau pour envoyer, activer et ordonner vos fichiers ELF/BIN sur la console. - Checksum: 2a42054fd9725e1d9595ff4add95abc30e5b49446fcdcb96c06775a376a841c4</description>
+      <title>pldmgr (v0.6.4)</title>
+      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.4/pldmgr_v0.6.4.elf</link>
+      <description>Interface d'administration et de gestion réseau pour envoyer, activer et ordonner vos fichiers ELF/BIN sur la console. - Checksum: 0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528</description>
     </item>
     <item>
       <title>ELF_Arsenal (v1.6.23)</title>
