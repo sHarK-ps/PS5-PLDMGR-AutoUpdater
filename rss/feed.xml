@@ -145,9 +145,9 @@
       <description>Easy remote server component. Port: 8080 - Checksum: 0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807</description>
     </item>
     <item>
-      <title>ps5upload (v13.0.6)</title>
-      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.0.6/ps5upload_v13.0.6.elf</link>
-      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 535bbe7583a0da07e74ee85e9adf797c0f8fddb5885947a36fc3384bfd6dfaec</description>
+      <title>ps5upload (v13.0.7)</title>
+      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.0.7/ps5upload_v13.0.7.elf</link>
+      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 1eca5d7702141d6ea7d3d80626cdd30fd1fdc420a651e9491335b6a841eaf5f6</description>
     </item>
     <item>
       <title>airpsx (0.19)</title>
@@ -165,9 +165,9 @@
       <description>Linux loader payload for the PS5. - Checksum: 9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49</description>
     </item>
     <item>
-      <title>ps5debug-NG (1.3.2)</title>
-      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_sdk_debug/ps5debug-NG/1.3.2/ps5debug-NG_v1.3.2.elf</link>
-      <description>Next generation debugger payload for PS5. - Checksum: 949b0e6e0fe3f24f4a820319fd76d9ccb92f9770cbb1a64b09a8eca5c1fc9ff3</description>
+      <title>ps5debug-NG (1.3.3)</title>
+      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_sdk_debug/ps5debug-NG/1.3.3/ps5debug-NG_v1.3.3.elf</link>
+      <description>Next generation debugger payload for PS5. - Checksum: f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c</description>
     </item>
     <item>
       <title>ps5-fw-spoof (26616621599)</title>
@@ -253,16 +253,6 @@
       <title>np-fake-signin (v1.4)</title>
       <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin_v1.4.elf</link>
       <description>Fake activate PS5 without PSN. - Checksum: 9ec8562b3e3f6508071e280037e225371d8a6c297e74b8ae4d240e357ee38eca</description>
-    </item>
-    <item>
-      <title>garlic-savemgr (v2.0)</title>
-      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_saves/garlic-savemgr/v2.0/garlic-savemgr_v2.0.elf</link>
-      <description>Save manager utility hosted on Forgejo. - Checksum: 805902a1ef3d54854850518b11602e0ab973192e0338fc30b28a3a9e4aae5be6</description>
-    </item>
-    <item>
-      <title>garlic-worker (v1.5.6)</title>
-      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_saves/garlic-worker/v1.5.6/garlic-worker_v1.5.6.elf</link>
-      <description>Garlic worker payload component. - Checksum: 9cee1b261cc257e08997c0da109109b24d829c362117ebb293f277087033f5c2</description>
     </item>
     <item>
       <title>savemnt-offset-dumper (1.0.0)</title>
