@@ -227,11 +227,11 @@
     },
     {
       "name": "ps5upload",
-      "filename": "ps5upload_v13.0.9.elf",
-      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.0.9/ps5upload_v13.0.9.elf",
+      "filename": "ps5upload_v13.0.15.elf",
+      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.0.15/ps5upload_v13.0.15.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v13.0.9",
-      "checksum": "e8c9ad42e763639a7b53b1c3ae3f55f5bbe041a03ecd0e2c9d0c935be01c434c"
+      "version": "v13.0.15",
+      "checksum": "52d03e0bea9fb81c6b9d6bf8bb6e7714cee55021971d8690442d530e1fd6eab7"
     },
     {
       "name": "airpsx",
@@ -379,11 +379,11 @@
     },
     {
       "name": "pldmgr",
-      "filename": "pldmgr_v0.6.4.elf",
-      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.4/pldmgr_v0.6.4.elf",
+      "filename": "pldmgr_v0.6.5.elf",
+      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.5/pldmgr_v0.6.5.elf",
       "description": "Interface d'administration et de gestion réseau pour envoyer, activer et ordonner vos fichiers ELF/BIN sur la console.",
-      "version": "v0.6.4",
-      "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528"
+      "version": "v0.6.5",
+      "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d"
     },
     {
       "name": "ELF_Arsenal",
