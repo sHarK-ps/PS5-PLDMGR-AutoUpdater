@@ -145,9 +145,9 @@
       <description>Easy remote server component. Port: 8080 - Checksum: 0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807</description>
     </item>
     <item>
-      <title>ps5upload (v13.0.21)</title>
-      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.0.21/ps5upload_v13.0.21.elf</link>
-      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 64e56f877a1a3839537892cdcb36ea04055e39bd03f9d351f676f577bdb45294</description>
+      <title>ps5upload (v13.1.1)</title>
+      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.1.1/ps5upload_v13.1.1.elf</link>
+      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 2b232b218a1d980ce307e8ff360cfd08e0cecaaa55a180a01a2f00f91b54b7b9</description>
     </item>
     <item>
       <title>airpsx (0.19)</title>
