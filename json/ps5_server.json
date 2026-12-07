@@ -2,6 +2,14 @@
   "name": "Ps5 Server",
   "payloads": [
     {
+      "name": "zftp",
+      "filename": "zftp_v1.7.1.bin",
+      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/zftpd/v1.7.1/zftp_v1.7.1.bin",
+      "description": "FTP server payload for PS5. Port: 21",
+      "version": "v1.7.1",
+      "checksum": "f2d6c179e10f11ffd654f01672efc05e6a25ce58036e6db0269f02b4a5d5b63d"
+    },
+    {
       "name": "zhttp",
       "filename": "zhttp_v1.7.1.elf",
       "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/zftpd/v1.7.1/zhttp_v1.7.1.elf",
@@ -24,14 +32,6 @@
       "description": "FTP server payload for PS5. Port: 21",
       "version": "v1.7.1",
       "checksum": "80d1440e487976927c34d0dfe896829884f8fde44cc1438e950e8c38f5c71693"
-    },
-    {
-      "name": "zftp",
-      "filename": "zftp_v1.7.1.bin",
-      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/zftpd/v1.7.1/zftp_v1.7.1.bin",
-      "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.7.1",
-      "checksum": "f2d6c179e10f11ffd654f01672efc05e6a25ce58036e6db0269f02b4a5d5b63d"
     },
     {
       "name": "elfldr",
@@ -99,11 +99,11 @@
     },
     {
       "name": "ps5upload",
-      "filename": "ps5upload_v13.1.10.elf",
-      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.1.10/ps5upload_v13.1.10.elf",
+      "filename": "ps5upload_v13.1.12.elf",
+      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.1.12/ps5upload_v13.1.12.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v13.1.10",
-      "checksum": "6bf0789e619a249e8fdc6af278491859c63810b75bdb391ea5fa8cb622e975ed"
+      "version": "v13.1.12",
+      "checksum": "0f64c1cc9f638e5945f89d95092b0620a44d48cb97821db0fa3cb4acc2ff241d"
     },
     {
       "name": "airpsx",
