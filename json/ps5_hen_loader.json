@@ -11,11 +11,11 @@
     },
     {
       "name": "PS5_Unified_Autoloader",
-      "filename": "PS5_Unified_Autoloader_v0.1.7-abc3b82.elf",
-      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.7-abc3b82/PS5_Unified_Autoloader_v0.1.7-abc3b82.elf",
+      "filename": "PS5_Unified_Autoloader_v0.1.8-eb06156.elf",
+      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.8-eb06156/PS5_Unified_Autoloader_v0.1.8-eb06156.elf",
       "description": "Chargeur universel de payloads permettant de lancer automatiquement vos outils favoris au démarrage de l'exploit.",
-      "version": "v0.1.7-abc3b82",
-      "checksum": "cc6a464ceaa23472cc35d557efe60a5fc3f8ebd46cf1a84790c04a2be9c5bee1"
+      "version": "v0.1.8-eb06156",
+      "checksum": "6396e3d4fd18c25dc2172b3550e6ff3dcd625f800b95295bf0b827a09c7069a1"
     },
     {
       "name": "pldmgr",

@@ -145,9 +145,9 @@
       <description>Easy remote server component. Port: 8080 - Checksum: 0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807</description>
     </item>
     <item>
-      <title>ps5upload (v13.1.12)</title>
-      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.1.12/ps5upload_v13.1.12.elf</link>
-      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 0f64c1cc9f638e5945f89d95092b0620a44d48cb97821db0fa3cb4acc2ff241d</description>
+      <title>ps5upload (v13.1.14)</title>
+      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.1.14/ps5upload_v13.1.14.elf</link>
+      <description>PS5 Upload server / tool. Port: 9025 - Checksum: a4191c475f291b91985d7c0c7365cb6dd783bcb06a4098a548b135aeb42ea629</description>
     </item>
     <item>
       <title>airpsx (0.19)</title>
@@ -235,9 +235,9 @@
       <description>Le Homebrew Enabler (HEN) de référence pour la PS5 avec serveurs de triche, plugins et gestionnaire de mémoire intégrés. - Checksum: 4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e</description>
     </item>
     <item>
-      <title>PS5_Unified_Autoloader (v0.1.7-abc3b82)</title>
-      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.7-abc3b82/PS5_Unified_Autoloader_v0.1.7-abc3b82.elf</link>
-      <description>Chargeur universel de payloads permettant de lancer automatiquement vos outils favoris au démarrage de l'exploit. - Checksum: cc6a464ceaa23472cc35d557efe60a5fc3f8ebd46cf1a84790c04a2be9c5bee1</description>
+      <title>PS5_Unified_Autoloader (v0.1.8-eb06156)</title>
+      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.8-eb06156/PS5_Unified_Autoloader_v0.1.8-eb06156.elf</link>
+      <description>Chargeur universel de payloads permettant de lancer automatiquement vos outils favoris au démarrage de l'exploit. - Checksum: 6396e3d4fd18c25dc2172b3550e6ff3dcd625f800b95295bf0b827a09c7069a1</description>
     </item>
     <item>
       <title>pldmgr (v0.6.6)</title>

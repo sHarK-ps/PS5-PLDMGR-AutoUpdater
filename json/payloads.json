@@ -227,11 +227,11 @@
     },
     {
       "name": "ps5upload",
-      "filename": "ps5upload_v13.1.12.elf",
-      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.1.12/ps5upload_v13.1.12.elf",
+      "filename": "ps5upload_v13.1.14.elf",
+      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.1.14/ps5upload_v13.1.14.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v13.1.12",
-      "checksum": "0f64c1cc9f638e5945f89d95092b0620a44d48cb97821db0fa3cb4acc2ff241d"
+      "version": "v13.1.14",
+      "checksum": "a4191c475f291b91985d7c0c7365cb6dd783bcb06a4098a548b135aeb42ea629"
     },
     {
       "name": "airpsx",
@@ -371,11 +371,11 @@
     },
     {
       "name": "PS5_Unified_Autoloader",
-      "filename": "PS5_Unified_Autoloader_v0.1.7-abc3b82.elf",
-      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.7-abc3b82/PS5_Unified_Autoloader_v0.1.7-abc3b82.elf",
+      "filename": "PS5_Unified_Autoloader_v0.1.8-eb06156.elf",
+      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_hen_loader/PS5_Unified_Autoloader/v0.1.8-eb06156/PS5_Unified_Autoloader_v0.1.8-eb06156.elf",
       "description": "Chargeur universel de payloads permettant de lancer automatiquement vos outils favoris au démarrage de l'exploit.",
-      "version": "v0.1.7-abc3b82",
-      "checksum": "cc6a464ceaa23472cc35d557efe60a5fc3f8ebd46cf1a84790c04a2be9c5bee1"
+      "version": "v0.1.8-eb06156",
+      "checksum": "6396e3d4fd18c25dc2172b3550e6ff3dcd625f800b95295bf0b827a09c7069a1"
     },
     {
       "name": "pldmgr",
