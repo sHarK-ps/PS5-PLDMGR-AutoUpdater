@@ -10,20 +10,20 @@
       "checksum": "f2d6c179e10f11ffd654f01672efc05e6a25ce58036e6db0269f02b4a5d5b63d"
     },
     {
-      "name": "zhttp",
-      "filename": "zhttp_v1.7.1.elf",
-      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/zftpd/v1.7.1/zhttp_v1.7.1.elf",
-      "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.7.1",
-      "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf"
-    },
-    {
       "name": "zftp",
       "filename": "zftp_v1.7.1.elf",
       "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/zftpd/v1.7.1/zftp_v1.7.1.elf",
       "description": "FTP server payload for PS5. Port: 21",
       "version": "v1.7.1",
       "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1"
+    },
+    {
+      "name": "zhttp",
+      "filename": "zhttp_v1.7.1.elf",
+      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/zftpd/v1.7.1/zhttp_v1.7.1.elf",
+      "description": "FTP server payload for PS5. Port: 21",
+      "version": "v1.7.1",
+      "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf"
     },
     {
       "name": "zhttp",
