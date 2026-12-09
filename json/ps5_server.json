@@ -99,11 +99,11 @@
     },
     {
       "name": "ps5upload",
-      "filename": "ps5upload_v13.1.18.elf",
-      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.1.18/ps5upload_v13.1.18.elf",
+      "filename": "ps5upload_v13.1.20.elf",
+      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.1.20/ps5upload_v13.1.20.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v13.1.18",
-      "checksum": "3a6380953e4b81642b08e9886f658ba76ebd34c88d408c1f262b52e36b85dfe5"
+      "version": "v13.1.20",
+      "checksum": "082574651a2e67444c0d45eb13d51d1c688d58545ca37a01ac71619fa8d1daea"
     },
     {
       "name": "airpsx",

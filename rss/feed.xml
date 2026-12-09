@@ -145,9 +145,9 @@
       <description>Easy remote server component. Port: 8080 - Checksum: 0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807</description>
     </item>
     <item>
-      <title>ps5upload (v13.1.18)</title>
-      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.1.18/ps5upload_v13.1.18.elf</link>
-      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 3a6380953e4b81642b08e9886f658ba76ebd34c88d408c1f262b52e36b85dfe5</description>
+      <title>ps5upload (v13.1.20)</title>
+      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.1.20/ps5upload_v13.1.20.elf</link>
+      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 082574651a2e67444c0d45eb13d51d1c688d58545ca37a01ac71619fa8d1daea</description>
     </item>
     <item>
       <title>airpsx (0.19)</title>
@@ -243,6 +243,16 @@
       <title>pldmgr (v0.6.6)</title>
       <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_hen_loader/PS5_Payload_Manager/v0.6.6/pldmgr_v0.6.6.elf</link>
       <description>Interface d'administration et de gestion réseau pour envoyer, activer et ordonner vos fichiers ELF/BIN sur la console. - Checksum: 43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43</description>
+    </item>
+    <item>
+      <title>ELF_Arsenal (v1.6.23)</title>
+      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf</link>
+      <description>Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées. - Checksum: 20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5</description>
+    </item>
+    <item>
+      <title>np-fake-signin (v1.4)</title>
+      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin_v1.4.elf</link>
+      <description>Fake activate PS5 without PSN. - Checksum: 9ec8562b3e3f6508071e280037e225371d8a6c297e74b8ae4d240e357ee38eca</description>
     </item>
     <item>
       <title>savemnt-offset-dumper (1.0.0)</title>
