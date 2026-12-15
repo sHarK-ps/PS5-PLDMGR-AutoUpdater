@@ -145,9 +145,9 @@
       <description>Easy remote server component. Port: 8080 - Checksum: 0563ed163a921dd9d2fe8bb5e12ab60c28f9175cc1cb2f718a389213cecca807</description>
     </item>
     <item>
-      <title>ps5upload (v13.1.37)</title>
-      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.1.37/ps5upload_v13.1.37.elf</link>
-      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 358022cb97961d7f7495d977dd3a8994a654bd344db14d1e4970c70c60303edc</description>
+      <title>ps5upload (v13.1.38)</title>
+      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.1.38/ps5upload_v13.1.38.elf</link>
+      <description>PS5 Upload server / tool. Port: 9025 - Checksum: 5db9d90a1a1e9fdcd681dc5aee755ccd72cca87ca2e36a8818b7727f078b0720</description>
     </item>
     <item>
       <title>airpsx (0.19)</title>
@@ -248,11 +248,6 @@
       <title>ELF_Arsenal (v1.6.23)</title>
       <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf</link>
       <description>Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées. - Checksum: 20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5</description>
-    </item>
-    <item>
-      <title>np-fake-signin (v1.4)</title>
-      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin_v1.4.elf</link>
-      <description>Fake activate PS5 without PSN. - Checksum: 9ec8562b3e3f6508071e280037e225371d8a6c297e74b8ae4d240e357ee38eca</description>
     </item>
     <item>
       <title>savemnt-offset-dumper (1.0.0)</title>
