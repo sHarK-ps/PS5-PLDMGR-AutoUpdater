@@ -135,9 +135,9 @@
       <description>Drakmor's variant of the FTP server. Port: 21 - Checksum: f19ae469b25453a7a4af4529527521d31f143100f18a2c6839666e7121c8bd32</description>
     </item>
     <item>
-      <title>ps5-ezremote-client (2.22)</title>
-      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5-ezremote-client/2.22/ps5-ezremote-client_v2.22.elf</link>
-      <description>Easy remote client application for PS5. - Checksum: ae5b9593ef9f94b9b8a9eeed794119009d716cb4c32039ec750c5167ad7943da</description>
+      <title>ps5-ezremote-client (2.23)</title>
+      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5-ezremote-client/2.23/ps5-ezremote-client_v2.23.elf</link>
+      <description>Easy remote client application for PS5. - Checksum: fbb4c63904bf5615de0fb143ac25dee5e37fd9381ab1a4852664b9d6a4c54cc0</description>
     </item>
     <item>
       <title>ps5-ezremote-server (1.13)</title>
@@ -245,9 +245,9 @@
       <description>Interface d'administration et de gestion réseau pour envoyer, activer et ordonner vos fichiers ELF/BIN sur la console. - Checksum: 43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43</description>
     </item>
     <item>
-      <title>ELF_Arsenal (v1.6.23)</title>
-      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_hen_loader/ELF_Arsenal/v1.6.23/ELF_Arsenal_v1.6.23.elf</link>
-      <description>Boîte à outils regroupant une collection complète de payloads utilitaires pour les consoles jailbreakées. - Checksum: 20cdb0979ce627aff8e684a4506e18390a72492d5e3aa15ecef0bfe1bca08bb5</description>
+      <title>np-fake-signin (v1.4)</title>
+      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/PS5_Activation/np-fake-signin/v1.4/np-fake-signin_v1.4.elf</link>
+      <description>Fake activate PS5 without PSN. - Checksum: 9ec8562b3e3f6508071e280037e225371d8a6c297e74b8ae4d240e357ee38eca</description>
     </item>
     <item>
       <title>savemnt-offset-dumper (1.0.0)</title>

@@ -83,11 +83,11 @@
     },
     {
       "name": "ps5-ezremote-client",
-      "filename": "ps5-ezremote-client_v2.22.elf",
-      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5-ezremote-client/2.22/ps5-ezremote-client_v2.22.elf",
+      "filename": "ps5-ezremote-client_v2.23.elf",
+      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5-ezremote-client/2.23/ps5-ezremote-client_v2.23.elf",
       "description": "Easy remote client application for PS5.",
-      "version": "2.22",
-      "checksum": "ae5b9593ef9f94b9b8a9eeed794119009d716cb4c32039ec750c5167ad7943da"
+      "version": "2.23",
+      "checksum": "fbb4c63904bf5615de0fb143ac25dee5e37fd9381ab1a4852664b9d6a4c54cc0"
     },
     {
       "name": "ps5-ezremote-server",
