@@ -110,9 +110,9 @@
       <description>ELF Loader utility. Port: 9020 / 9021 - Checksum: 66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458</description>
     </item>
     <item>
-      <title>ftpsrv_ps5-payload (v0.22)</title>
-      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ftpsrv_ps5-payload/v0.22/ftpsrv_ps5-payload_v0.22.elf</link>
-      <description>FTP server background daemon. Port: 21 - Checksum: 5e845b93dac8906f15f72dbe5b3ee07d3a4c47474a3afd4126d8ba4a280b106d</description>
+      <title>ftpsrv_ps5-payload (v0.23)</title>
+      <link>https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ftpsrv_ps5-payload/v0.23/ftpsrv_ps5-payload_v0.23.elf</link>
+      <description>FTP server background daemon. Port: 21 - Checksum: 50f413e2b5f35958fefec315a210fa39ee6f64bcc3f82f2c7568fd82fc889888</description>
     </item>
     <item>
       <title>websrv (v0.35)</title>

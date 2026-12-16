@@ -171,11 +171,11 @@
     },
     {
       "name": "ftpsrv_ps5-payload",
-      "filename": "ftpsrv_ps5-payload_v0.22.elf",
-      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ftpsrv_ps5-payload/v0.22/ftpsrv_ps5-payload_v0.22.elf",
+      "filename": "ftpsrv_ps5-payload_v0.23.elf",
+      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ftpsrv_ps5-payload/v0.23/ftpsrv_ps5-payload_v0.23.elf",
       "description": "FTP server background daemon. Port: 21",
-      "version": "v0.22",
-      "checksum": "5e845b93dac8906f15f72dbe5b3ee07d3a4c47474a3afd4126d8ba4a280b106d"
+      "version": "v0.23",
+      "checksum": "50f413e2b5f35958fefec315a210fa39ee6f64bcc3f82f2c7568fd82fc889888"
     },
     {
       "name": "websrv",
