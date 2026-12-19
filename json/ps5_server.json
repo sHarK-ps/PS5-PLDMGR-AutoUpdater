@@ -10,6 +10,14 @@
       "checksum": "80d1440e487976927c34d0dfe896829884f8fde44cc1438e950e8c38f5c71693"
     },
     {
+      "name": "zhttp",
+      "filename": "zhttp_v1.7.1.elf",
+      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/zftpd/v1.7.1/zhttp_v1.7.1.elf",
+      "description": "FTP server payload for PS5. Port: 21",
+      "version": "v1.7.1",
+      "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf"
+    },
+    {
       "name": "zftp",
       "filename": "zftp_v1.7.1.bin",
       "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/zftpd/v1.7.1/zftp_v1.7.1.bin",
@@ -26,14 +34,6 @@
       "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1"
     },
     {
-      "name": "zhttp",
-      "filename": "zhttp_v1.7.1.elf",
-      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/zftpd/v1.7.1/zhttp_v1.7.1.elf",
-      "description": "FTP server payload for PS5. Port: 21",
-      "version": "v1.7.1",
-      "checksum": "833adfc1f2274c63a0a1f60a274427ef6f1bc97d2077d13cbc8b91e62f0da6bf"
-    },
-    {
       "name": "elfldr",
       "filename": "elfldr_v0.28.elf",
       "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/elfldr/v0.28/elfldr_v0.28.elf",
@@ -47,7 +47,7 @@
       "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ftpsrv_ps5-payload/v0.23/ftpsrv_ps5-payload_v0.23.elf",
       "description": "FTP server background daemon. Port: 21",
       "version": "v0.23",
-      "checksum": "50f413e2b5f35958fefec315a210fa39ee6f64bcc3f82f2c7568fd82fc889888"
+      "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9"
     },
     {
       "name": "websrv",
@@ -99,11 +99,11 @@
     },
     {
       "name": "ps5upload",
-      "filename": "ps5upload_v13.1.43.elf",
-      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.1.43/ps5upload_v13.1.43.elf",
+      "filename": "ps5upload_v13.1.44.elf",
+      "url": "https://shark-ps.github.io/PS5-PLDMGR-AutoUpdater/payloads/ps5_server/ps5upload/v13.1.44/ps5upload_v13.1.44.elf",
       "description": "PS5 Upload server / tool. Port: 9025",
-      "version": "v13.1.43",
-      "checksum": "dfd8ddbdd8424e48acbf47c9f0463bdd09f8b8a050ab2c3622b2de72813e0251"
+      "version": "v13.1.44",
+      "checksum": "2c3a1c49a16b88475a3eeb3f448a7b9547f493c0d1db16e91b374a7b46ae092f"
     },
     {
       "name": "airpsx",
